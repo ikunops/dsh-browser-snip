@@ -1,0 +1,59 @@
+{
+  "name": "dsh-browser-snip",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Screenshot and annotate the right-Sidebar browser page: select a region, draw boxes/ellipses/arrows/lines/freehand/text/mosaic, then insert the PNG into the DSH composer.",
+  "license": "MIT",
+  "author": "ikunops",
+  "engines": {
+    "node": ">=22.13",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "screenshot",
+    "annotate",
+    "sidebar-browser"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ikunops/dsh-browser-snip.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "test"
+  ],
+  "scripts": {
+    "test": "node test/smoke.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
