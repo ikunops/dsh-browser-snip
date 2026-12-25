@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "type": "module",
   "description": "Screenshot and annotate the right-Sidebar browser page: select a region, draw boxes/ellipses/arrows/lines/freehand/text/mosaic, then insert the PNG into the DSH composer.",
-  "license": "MIT",
-  "author": "ikunops",
+  "license": "AGPL-3.0-only",
+  "author": "ikunops <308492886@qq.com>",
   "engines": {
     "node": ">=22.13",
     "dsh": ">=0.2.2-rc.1"
@@ -35,7 +35,8 @@
     "icon.svg",
     "README.md",
     "LICENSE",
-    "test"
+    "test",
+    "COMMERCIAL.md"
   ],
   "scripts": {
     "test": "node test/smoke.cjs"

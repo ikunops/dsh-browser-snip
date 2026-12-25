@@ -57,3 +57,12 @@ node test/smoke.cjs
 - `index.js`：Host 半（空实现，无路由）
 - `cordis.patch.yml`、`locale/*.json`、`icon.svg`：DSH 插件清单与本地化
 - `test/smoke.cjs`：jsdom 冒烟测试
+
+## License
+
+Dual-licensed, pick one:
+
+- **AGPL-3.0-only** — free, if you keep the source open, including when you serve a modified version over a network. Full text in [`LICENSE`](LICENSE).
+- **Commercial license** — paid, if you want to keep your changes closed. See [`COMMERCIAL.md`](COMMERCIAL.md).
+
+Commercial-license contact: **308492886@qq.com**
